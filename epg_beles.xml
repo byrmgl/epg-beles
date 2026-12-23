@@ -1,1 +1,111 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="none" generator-info-url="none">
+ <channel id="Sport.1.-.myTeamTV.de">
+    <display-name lang="en">Sport 1 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s102885_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s102885_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.2.-.myTeamTV.de">
+    <display-name lang="en">Sport 2 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s102886_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s102886_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.3.-.myTeamTV.de">
+    <display-name lang="en">Sport 3 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s102887_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s102887_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.4.-.myTeamTV.de">
+    <display-name lang="en">Sport 4 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s102888_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s102888_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.5.-.myTeamTV.de">
+    <display-name lang="en">Sport 5 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s102889_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s102889_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.6.-.myTeamTV.de">
+    <display-name lang="en">Sport 6 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s102890_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s102890_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.7.-.myTeamTV.de">
+    <display-name lang="en">Sport 7 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s102891_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s102891_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.8.-.myTeamTV.de">
+    <display-name lang="en">Sport 8 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s104797_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s104797_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.9.-.myTeamTV.de">
+    <display-name lang="en">Sport 9 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s104798_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s104798_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.10.-.myTeamTV.de">
+    <display-name lang="en">Sport 10 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s104799_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s104799_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.11.-.myTeamTV.de">
+    <display-name lang="en">Sport 11 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s104800_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s104800_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.12.-.myTeamTV.de">
+    <display-name lang="en">Sport 12 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s104801_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s104801_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.13.-.myTeamTV.de">
+    <display-name lang="en">Sport 13 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s104802_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s104802_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.14.-.myTeamTV.de">
+    <display-name lang="en">Sport 14 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s104803_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s104803_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.15.-.myTeamTV.de">
+    <display-name lang="en">Sport 15 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s100576_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s100576_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.16.-.myTeamTV.de">
+    <display-name lang="en">Sport 16 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s100577_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s100577_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.17.-.myTeamTV.de">
+    <display-name lang="en">Sport 17 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s100581_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s100581_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  <channel id="Sport.18.-.myTeamTV.de">
+    <display-name lang="en">Sport 18 - myTeamTV</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s100582_ll_h15_ac.png?w=360&amp;h=270" />
+    <icon src="http://dtil.tmsimg.com/assets/s100582_ll_h15_ac.png?w=360&amp;h=270" />
+    <url>http://www.tmsapi.com</url>
+  </channel>
+  </tv>
